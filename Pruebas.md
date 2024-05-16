@@ -1,4 +1,6 @@
 # 1. Estrategia de pruebas utilizadas
+## Técnica de pruebas
+Se realizan pruebas dinámicas usando la técnica de caja negra para verificar las funcionalidades. También se realizan pruebas estáticas, las cuales consisten en una revisión del código cada vez que se hace un PR a la rama develop, requerida para la aceptación de éste.
 ## Tipos de pruebas
 Se realizan dos tipos de prueba:
 - Pruebas de integración: Se realizan pruebas de integración para verificar el funcionamiento en conjunto de los módulos del backend de la aplicación.
