@@ -9,6 +9,8 @@ Se realizan dos tipos de prueba:
 La herramienta a utilizar es RobotFramework y sus librerias: SeleniumLibrary, DatabaseLibrary, RESTinstance y requests. Esta herramienta nos permite ejecutar casos de pruebas de manera automatizada.
 ## Ciclos de prueba
 Se realizan 2 ciclos de prueba. Luego de la realización del primer ciclo de prueba se solucionan los defectos encontrados y se procede a ejecutar el segundo ciclo de pruebas.
+## Pruebas realizadas
+Las pruebas se pueden encontrar en el siguiente link: [Click aqui](https://docs.google.com/spreadsheets/d/e/2PACX-1vSZg6uICEUomkLwfYpkvW0aLZ9vmHswBwfWsN-lneJy51otUc5zQqyaBBMh5JZ-jhHzao-39vQXLJnr/pubhtml).
 # 2. Procedimiento ejecución de pruebas
 **Las instrucciones específicas para ejecutar las pruebas, se encuentran en el repositorio -> directorio tests -> README.md**.
 ## Ambiente local de la aplicación
