@@ -10,7 +10,7 @@ La herramienta a utilizar es RobotFramework y sus librerias: SeleniumLibrary, Da
 ## Ciclos de prueba
 Se realizan 2 ciclos de prueba. Luego de la realización del primer ciclo de prueba se solucionan los defectos encontrados y se procede a ejecutar el segundo ciclo de pruebas.
 # 2. Procedimiento ejecución de pruebas
-**Las instrucciones específicas para ejecutar las pruebas, se encuentran en el repositorio, directorio tests, README.md**.
+**Las instrucciones específicas para ejecutar las pruebas, se encuentran en el repositorio -> directorio tests -> README.md**.
 ## Ambiente local de la aplicación
 El sistema bajo prueba se ejecuta en un ambiente local usando Docker. Este consiste en 3 contenedores: frontend, backend y bd. Esto permite una fácil y rápida ejecución de la aplicación con el comando docker compose. 
 ## Datos para pruebas
