@@ -1,0 +1,2 @@
+# Modelo SQL
+Ingresa al siguiente link para ver el modelo SQL: [https://dbdocs.io/ignacio.alvaradome/proyecto-pruebas-sw?view=relationships](https://dbdocs.io/ignacio.alvaradome/proyecto-pruebas-sw?view=relationships)
