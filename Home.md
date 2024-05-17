@@ -1,1 +1,1 @@
-Welcome to the proyecto-pruebas-sw wiki!
+Bienvenido a la wiki de proyecto-pruebas-sw!
