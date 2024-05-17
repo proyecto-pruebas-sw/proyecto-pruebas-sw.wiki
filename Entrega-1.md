@@ -39,4 +39,12 @@ Antes de ejecutar cada suite de tests, se deben eliminar los datos en la BD exis
 ### Herramienta de tests (RobotFramework)
 Con RobotFramework esta herramienta se realizan 2 ejecuciones, una para ejecutar el suite de pruebas de integración del backend y otra para ejecutar el suite de pruebas de sistema.
 ## 3. Reporte de resultados
-# Problemas encontrados
+# Problemas y Desafíos encontrados
+## 1. Herramienta de testing: Testsigma
+La primera herramienta seleccionada para realizar los casos de prueba en la aplicación web desarrollada fue Testsigma. El problema de usar Testsigma fue que, al ser una herramienta de pago, desde la página oficial [Testsigma](https://testsigma.com) solamente se podía acceder a una versión de prueba que dura 7 días. Al intentar crear una cuenta para solicitar la prueba desde la página web, nos notificaron que llegaría un correo electrónico para agendar una reunión para crearnos la cuenta y poder usar el software. Dicho correo para asistir a la reunión no llegó nunca. Tres integrantes del equipo solicitaron la prueba gratuita y a ninguno de nosotros nos llegó el correo.
+## 2. Robot Framework
+Dado que tuvimos que cambiar la herramienta de testing a una que fuera gratuita y que fuera compatible con la arquitectura del proyecto, encontramos Robot Framework. Fue un desafío para el equipo utilizar esta herramienta debido al corto plazo en el que tuvimos que aprender los conceptos básicos de la herramienta, como sintaxis, estructura de los tests, librerías del framework, etc. En corto tiempo logramos realizar varios casos de prueba utilizando la herramienta y logramos verificar parte de los requisitos funcionales del sistema.
+## 3. Productivo en Azure
+Otro problema fue el despliegue de la aplicación web en Azure. Desplegamos el sistema en Azure y quedó funcionando bien. El problema fue que el día anterior a la entrega se realizó un último despliegue con la versión actualizada del sistema y, al probar el sistema desplegado, ocurrió un conflicto con algunas dependencias y eso generaba un error al entrar al detalle de un médico. Por lo que no se pudo solucionar antes de la entrega.
+## 4. Un desarrollador menos
+Otro desafío encontrado fue que el equipo de desarrollo sufrió una baja de un miembro, por lo que el trabajo que estaba distribuido en 4 personas tuvo que ser reasignado para que pueda ser realizado por 3. Esto fue un desafío, ya que la baja del compañero fue unos días antes de la entrega, y el trabajo que debía ser realizado por él, hasta ese momento, no había sido completado. Como equipo logramos distribuirnos las tareas para poder cumplir con todo lo solicitado.
