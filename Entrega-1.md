@@ -1,3 +1,5 @@
+# Video
+En el siguiente video se presenta información complementaria a cada punto presentado en este documento: [https://youtu.be/T3Xp2whfJv0](https://youtu.be/T3Xp2whfJv0)
 # Alcances de la herramienta
 La herramienta utilizada para testing corresponde a [Robot Framework](https://robotframework.org/). Este framework de código abierto está hecho para realizar tests automatizados y procesos tipo [RPA](https://www.uipath.com/rpa/robotic-process-automation), su sintaxis y compatibilidad con múltiples lenguajes lo hace una herramienta muy versátil.
 
@@ -39,6 +41,10 @@ Antes de ejecutar cada suite de tests, se deben eliminar los datos en la BD exis
 ### Herramienta de tests (RobotFramework)
 Con RobotFramework esta herramienta se realizan 2 ejecuciones, una para ejecutar el suite de pruebas de integración del backend y otra para ejecutar el suite de pruebas de sistema.
 ## 3. Reporte de resultados
+### Tests de integración del backend
+36 test totales, 33 pasaron y 3 fallaron.
+### Tests de sistema
+16 test totales, 16 pasaron y 0 fallaron.
 # Problemas y Desafíos encontrados
 ## 1. Herramienta de testing: Testsigma
 La primera herramienta seleccionada para realizar los casos de prueba en la aplicación web desarrollada fue Testsigma. El problema de usar Testsigma fue que, al ser una herramienta de pago, desde la página oficial [Testsigma](https://testsigma.com) solamente se podía acceder a una versión de prueba que dura 7 días. Al intentar crear una cuenta para solicitar la prueba desde la página web, nos notificaron que llegaría un correo electrónico para agendar una reunión para crearnos la cuenta y poder usar el software. Dicho correo para asistir a la reunión no llegó nunca. Tres integrantes del equipo solicitaron la prueba gratuita y a ninguno de nosotros nos llegó el correo.
