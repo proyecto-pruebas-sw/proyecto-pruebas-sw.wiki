@@ -24,3 +24,9 @@ Se integró el workspace de Jenkins con Slack, de manera que cada vez que comien
 A nuestro workspace le agregamos todos los pasos necesarios para ejecutar un build, los pasos automatizados fueron: Actualizar el repositorio, preparar entorno de pruebas, ejecutar las pruebas, bajar entorno de prueba, desplegar contenedores de producción. 
 
 # Problemas encontrados y soluciones
+## 1. ¿Event listener o  integración de primereact/calendar y formik?
+Uno de los problemas que encontramos a la hora de probar los requerimientos, fue que el input de fecha de nacimiento en la funcionalidad de crear y editar experiencia o educación, presenta un problema pequeño. Al momento de desplegar el calendario flotante para que la persona pueda ingresar una fecha, si uno intenta cambiar el año, mes o simplemente seleccionando un día, dicho calendario flotante se cierra y no deja seleccionar la primera vez. Estuvimos probando diversas maneras de intentar solucionar ese pequeño bug y no encontramos como. También probamos creando un componente básico solamente con el calendario, y aun así ocurría que se cerraba el calendario flotante.
+## 2. Desarrollo frontend depende de los endpoints de la api del backend
+Otro problema encontrado fue que el desarrollo del frontend tenia que esperar a que los endpoints del backend estuvieran funcionando para proceder a crear las nuevas vistas. Se soluciono agilizando el desarrollo de los endpoints.
+## 3. Visualizador de base de datos PgAdmin4
+Para visualizar los datos en la base de datos se utilizo la aplicación PgAdmin4. Esta aplicación presentaba problemas de conexión con el contenedor de la base de datos debido a que el antivirus estaba bloqueando las conexiones. El antivirus Kaspersky entraba en conflicto con la conexión del contenedor de postgres y PgAdmin. La forma de solucionar esto fue deshabilitando el antivirus.
