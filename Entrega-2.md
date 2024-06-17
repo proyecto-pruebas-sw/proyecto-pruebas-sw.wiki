@@ -1,5 +1,5 @@
 # Video
-En el siguiente video se presenta información complementaria a cada punto presentado en este documento: []()
+En el siguiente video se presenta información complementaria a cada punto presentado en este documento: [https://youtu.be/vSeGkw8lUzY](https://youtu.be/vSeGkw8lUzY)
 # Alcances de la herramienta
 Para esta entrega se usó principalmente la herramienta Jenkins en conjunto con las demás herramientas ya utilizadas en la entrega anterior, como lo son Github, Slack, Docker, Jira y RobotFramework.
 
