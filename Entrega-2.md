@@ -30,3 +30,6 @@ Uno de los problemas que encontramos a la hora de probar los requerimientos, fue
 Otro problema encontrado fue que el desarrollo del frontend tenia que esperar a que los endpoints del backend estuvieran funcionando para proceder a crear las nuevas vistas. Se soluciono agilizando el desarrollo de los endpoints.
 ## 3. Visualizador de base de datos PgAdmin4
 Para visualizar los datos en la base de datos se utilizo la aplicación PgAdmin4. Esta aplicación presentaba problemas de conexión con el contenedor de la base de datos debido a que el antivirus estaba bloqueando las conexiones. El antivirus Kaspersky entraba en conflicto con la conexión del contenedor de postgres y PgAdmin. La forma de solucionar esto fue deshabilitando el antivirus.
+## 4. Herramientas CI/CD
+Fue un desafío para el equipo aprender a utilizar la herramienta Jenkins de CI/CD, ya que es primera vez que estamos trabajando con este tipo de herramientas. Tuvimos que aprender a modo general el funcionamiento de la herramienta Jenkins, las configuraciones que se deben tener y como integrar Jenkins con las demás herramientas utilizadas.
+
