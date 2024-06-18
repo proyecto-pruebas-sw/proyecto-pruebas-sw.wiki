@@ -8,6 +8,19 @@ Jenkis es una herramienta que permite
 
 # Descripción del trabajo realizado
 ## Proyecto
+
+El proyecto desarrollado corresponde a una aplicación de directorio médico, la cual soluciona el problema de búsqueda de los médicos del centro "Salud Integral", teniendo a disposición las especialidades, ubicación, experiencia profesional, entre otros. El proyecto satisface las necesidades de pacientes en localizar y agendar horarios con médicos de su preferencia. Por otra parte, se tiene las funcionalidades administrativas para gestionar a los médicos y sus especialidades.
+
+Para esta versión se realizó las correcciones correspondientes a las validaciones de los formularios existentes, se corrigieron aspectos de la interfaz tales como el color y orden de las entradas de texto. Luego, se desarrollaron dos nuevos requerimientos
+
+### Antecedentes académicos y laborales
+
+El perfil del médico contiene a disposición la opción para añadir, editar, y eliminar antecedentes académicos y laborales, ambos botones derivan al formulario correspondiente. Para esto fue necesario implementar nuevos endpoints a la API para realizar las peticiones correspondientes a la base de datos.
+
+### Foto de perfil
+
+A través del perfil del médico ahora su foto es editable, existiendo el botón correspondiente que permite al usuario seleccionar una foto y guardar los cambios. El procedimiento asociado es enviar la imagen al backend, la cual almacena la misma en la nube, guardando su url en la base de datos.
+
 ## Dependencias entre la herramienta y la aplicación
 El proceso de despliegue a producción de nuestra aplicación requiere de distintas etapas las cuales inicialmente se realizaban de manera manual: Ingresar a la VM de Azure, actualizar el repositorio, preparar entorno de pruebas, ejecutar las pruebas, bajar entorno de prueba, desplegar contenedores de producción. Jenkins nos permite realizar todos estos pasos de manera automática cuando se actualiza el repositorio de github o con sólo apretar un botón. Además Jenkins posee plugins que nos permiten integrarlo con nuestra herramienta de pruebas Robot Framework y también con Slack para poder visualizar notificaciones.
 
