@@ -1,3 +1,5 @@
+# Video
+En el siguiente video se presenta información complementaria a cada punto presentado en este documento: **insertar link**
 # Alcances de la solución
 # Descripción del trabajo realizado
 ## Organización del equipo
