@@ -1,6 +1,11 @@
 # Video
 En el siguiente video se presenta información complementaria a cada punto presentado en este documento: **insertar link**
-# Alcances de la solución
+# Alcances de la herramienta
+Para esta entrega, se utilizó Selenium para realizar pruebas de interfaz de usuario. Selenium es una herramienta de automatización de código abierto diseñada específicamente para pruebas de aplicaciones web.
+
+Mediante Selenium, se llevaron a cabo pruebas funcionales que simulan la interacción del usuario con la aplicación web. Estas pruebas incluyen la verificación de formularios, navegación a través de diferentes secciones del sitio, y la validación de respuestas y comportamientos del sistema frente a distintas entradas de datos.
+
+Se realizaron pruebas exhaustivas para garantizar que todos los elementos de la interfaz de usuario funcionen correctamente y que las interacciones del usuario no generen errores. Además, se integraron estas pruebas con el framework de pruebas existente para proporcionar una cobertura de pruebas más completa y asegurar la calidad y fiabilidad del sistema.
 # Descripción del trabajo realizado
 ## Organización del equipo
 Para esta entrega los 3 integrantes del equipo nos encargamos de realizar pruebas usando scripts de Selenium. Un integrante además de hacer las pruebas, también se encargó de integrar las pruebas de Selenium al pipeline de Jenkins.
