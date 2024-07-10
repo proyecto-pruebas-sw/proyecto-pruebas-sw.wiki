@@ -5,7 +5,7 @@ Para esta entrega, se utilizó Selenium para realizar pruebas de interfaz de usu
 
 Mediante Selenium, se llevaron a cabo pruebas funcionales que simulan la interacción del usuario con la aplicación web. Estas pruebas incluyen la verificación de formularios, navegación a través de diferentes secciones del sitio, y la validación de respuestas y comportamientos del sistema frente a distintas entradas de datos.
 
-Se realizaron pruebas exhaustivas para garantizar que todos los elementos de la interfaz de usuario funcionen correctamente y que las interacciones del usuario no generen errores. Además, se integraron estas pruebas con el framework de pruebas existente para proporcionar una cobertura de pruebas más completa y asegurar la calidad y fiabilidad del sistema.
+Se realizaron pruebas unitarias en los distintos componentes de la interfaz utilizando xpath y css selector para garantizar que todos los elementos funcionen correctamente y que las interacciones del usuario no generen errores. Para la realización de las pruebas unitarias se utilizo la librería unittest de python, la cual fue integrada con selenium.
 # Descripción del trabajo realizado
 ## Organización del equipo
 Para esta entrega los 3 integrantes del equipo nos encargamos de realizar pruebas usando scripts de Selenium. Un integrante además de hacer las pruebas, también se encargó de integrar las pruebas de Selenium al pipeline de Jenkins.
