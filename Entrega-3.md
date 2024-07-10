@@ -1,5 +1,5 @@
 # Video
-En el siguiente video se presenta información complementaria a cada punto presentado en este documento: [https://youtu.be/_n-AOdtBwVA](https://youtu.be/_n-AOdtBwVA)
+En el siguiente video se presenta información complementaria a cada punto presentado en este documento y también demostraciones en vivo: [https://youtu.be/_n-AOdtBwVA](https://youtu.be/_n-AOdtBwVA)
 # Alcances de la herramienta
 Para esta entrega, se utilizó Selenium para realizar pruebas de interfaz de usuario. Selenium es una herramienta de automatización de código abierto diseñada específicamente para pruebas de aplicaciones web.
 
