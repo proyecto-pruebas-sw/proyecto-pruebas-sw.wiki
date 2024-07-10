@@ -22,3 +22,15 @@ En la entrega 2 se creó un pipeline en Jenkins instalado en la nube (máquina v
 - Ejecutar los scripts de selenium.
 
 # Problemas encontrados y soluciones
+
+## XPath
+
+Entre algunos elementos a testear, era necesario localizarlos a través de la página por medio de XPath, obtener la dirección específica se vuelve problemático cuando son múltiples niveles de bloques.
+
+### Solución
+
+Se utilizó la extensión XPath Finder para Chrome, que por medio de hacer click al elemento buscado en la página, muestra el XPath de dicho elemento en la esquina inferior izquierda.
+
+## Otros problemas
+
+Un integrante del grupo tuvo problemas para importar y utilizar el entorno de pruebas, discusiones similares respecto a problemas de instalación de librerías pueden encontrarse en [stack overflow](https://stackoverflow.com/questions/12906351/importerror-no-module-named-psycopg2) y en discusiones de [github](https://github.com/pypa/pipenv/issues/3991). Las alternativas propuestas no lograron resolver el problema, se infiere que es un problema de compatibilidad con Windows. De forma alternativa se requirió la asistencia de otro miembro del grupo para realizar las pruebas mientras que el desarrollador asignado realizaba correcciones.
