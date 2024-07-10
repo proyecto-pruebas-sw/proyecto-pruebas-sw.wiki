@@ -1,11 +1,12 @@
 # Video
-En el siguiente video se presenta información complementaria a cada punto presentado en este documento: **insertar link**
+En el siguiente video se presenta información complementaria a cada punto presentado en este documento: [https://youtu.be/_n-AOdtBwVA](https://youtu.be/_n-AOdtBwVA)
 # Alcances de la herramienta
 Para esta entrega, se utilizó Selenium para realizar pruebas de interfaz de usuario. Selenium es una herramienta de automatización de código abierto diseñada específicamente para pruebas de aplicaciones web.
 
 Mediante Selenium, se llevaron a cabo pruebas funcionales que simulan la interacción del usuario con la aplicación web. Estas pruebas incluyen la verificación de formularios, navegación a través de diferentes secciones del sitio, y la validación de respuestas y comportamientos del sistema frente a distintas entradas de datos.
 
-Se realizaron pruebas unitarias en los distintos componentes de la interfaz utilizando xpath y css selector para garantizar que todos los elementos funcionen correctamente y que las interacciones del usuario no generen errores. Para la realización de las pruebas unitarias se utilizo la librería unittest de python, la cual fue integrada con selenium.
+Para poder ejecutar todos los tests en conjunto y además poder visualizar cuantos test pasaron y cuantos fallaron se usó la libreria unittest en conjunto con Selenium.
+
 # Descripción del trabajo realizado
 ## Organización del equipo
 Para esta entrega los 3 integrantes del equipo nos encargamos de realizar pruebas usando scripts de Selenium. Un integrante además de hacer las pruebas, también se encargó de integrar las pruebas de Selenium al pipeline de Jenkins.
